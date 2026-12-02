@@ -3,7 +3,7 @@
 
 **Engineering systems through design, analysis and environmental performance.**
 
-I am a Mechanical Engineer pursuing an M.Sc. in Sustainable Building Systems at Hochschule Ansbach, Germany. My work and academic interests sit at the intersection of mechanical engineering, sustainable technologies, building performance and data-driven environmental analysis.
+I am a Mechanical Engineer pursuing an Masters in Sustainable Building Systems at Hochschule Ansbach, Germany. My work and academic interests sit at the intersection of mechanical engineering, sustainable technologies, building performance and data-driven environmental analysis.
 
 My experience includes mechanical and piping design, 3D engineering modelling, comparative Life Cycle Assessment, sustainability benchmarking and analytical dashboard development.
 
@@ -28,7 +28,7 @@ I approach engineering problems by connecting technical fundamentals with measur
 ## 02 / PROFESSIONAL EXPERIENCE
 
 ### Sustainability Analytics Intern — Get FiBAR
-*September 2025 – December 2025 | Remote*
+*September 2025 – February 2026 | Remote*
 
 **Focus: Life Cycle Assessment, embodied carbon and environmental performance**
 
@@ -200,24 +200,24 @@ My objective is to turn engineering concepts into reproducible technical work th
 
 ## 07 / EDUCATION
 
-**M.Sc. — Sustainable Building Systems**  
+**Masters — Sustainable Building Systems**  
 Hochschule Ansbach, Germany  
 October 2023 – Expected 2026
 
-**B.E. — Mechanical Engineering**  
+**Bachelors — Mechanical Engineering**  
 University of Mumbai, India  
 June 2019 – May 2022
 
+**Diploma — Mechanical Engineering**  
+Larsen & Toubro institute of technology, India  
+June 2015 – May 2019
 ---
 
 ## 08 / CONNECT
 
 I welcome technical discussions and professional connections in mechanical engineering, sustainable buildings, energy systems, environmental assessment and engineering analytics.
 
-- **LinkedIn:** [Prasad Suryawanshi](https://www.linkedin.com/in/prasadsuryawanshi/)
-- **Portfolio:** [Engineering Portfolio](https://sites.google.com/view/prasad-suryawanshi/)
-- **Email:** [prasadsury03@gmail.com](mailto:prasadsury03@gmail.com)
+- **LinkedIn:** [Prasad Suryawanshi]       (https://www.linkedin.com/in/prasadsuryawanshi/)
+- **Portfolio:** [Engineering Portfolio]   (https://sites.google.com/view/prasad-suryawanshi/)
+- **Email:** [prasadsurya0325@gmail.com] or [prasadsury03@gmail.com] (mailto:prasadsury03@gmail.com)
 
----
-
-*Designing with engineering principles. Analysing with data. Evaluating with sustainability in mind.*
