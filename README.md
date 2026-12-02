@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Prasad Suryawanshi
 
-<!--
-**prasadsurya123/prasadsurya123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in Sustainable Building Systems at Hochschule Ansbach, Germany, with a background in Mechanical Engineering.
 
-Here are some ideas to get you started:
+I'm interested in sustainable buildings, energy efficiency, renewable energy, sustainability analysis, and life cycle assessment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This GitHub profile is where I share my academic projects, technical work, and practical learning in these areas.
+
+
+
+## Technical Skills
+
+- **Building & BIM:** Autodesk Revit, Dynamo, Hottgenroth ETU-Planer
+- **Energy & Renewable Energy:** PV*SOL, Polysun, HVAC systems, Building Physics
+- **Data Analysis:** Python, Power BI, Microsoft Excel
+- **Engineering:** AutoCAD, Mechanical Design, AVEVA E3D
+- **Sustainability:** Life Cycle Assessment (LCA), CO₂ Analysis, ESG, Energy Efficiency
