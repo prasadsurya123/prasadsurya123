@@ -1,56 +1,94 @@
-# Hi, I'm Prasad Suryawanshi
+# Prasad Suryawanshi
 
-I'm a Master's student in Sustainable Building Systems at Hochschule Ansbach, Germany, with a background in Mechanical Engineering.
+### Mechanical Engineering | Sustainable Building Systems | Energy & Data Analysis
 
-I'm interested in sustainable buildings, energy efficiency, renewable energy, sustainability analysis, and life cycle assessment.
+I am a Mechanical Engineer pursuing a Master's in Sustainable Building Systems at Hochschule Ansbach, Germany.
 
-This GitHub profile is where I share my academic projects, technical work, and practical learning in these areas.
+My interests lie in understanding how engineering systems work, how buildings consume energy, and how technical decisions influence environmental performance.
 
+I use this space to document projects, explore engineering tools, analyse data and share things I learn along the way.
 
+---
 
-## Technical Skills
+## 01 / CURRENT FOCUS
 
-- **Building & BIM:** Autodesk Revit, Dynamo, Hottgenroth ETU-Planer
-- **Energy & Renewable Energy:** PV*SOL, Polysun, HVAC systems, Building Physics
-- **Data Analysis:** Python, Power BI, Microsoft Excel
-- **Engineering:** AutoCAD, Mechanical Design, AVEVA E3D
-- **Sustainability:** Life Cycle Assessment (LCA), CO₂ Analysis, ESG, Energy Efficiency
+- Sustainable building design and building performance
+- Energy efficiency and renewable energy systems
+- Life Cycle Assessment (LCA) and environmental impact
+- BIM-based building design and HVAC systems
+- Sustainability data analysis and visualisation
 
+## 02 / TECHNICAL TOOLKIT
 
+| Area | Tools & Technologies |
+|---|---|
+| BIM & Building Design | Autodesk Revit, Dynamo |
+| Energy Simulation | Hottgenroth ETU-Planer, PV*SOL, Polysun |
+| Data Analysis | Python, Power BI, Excel |
+| Mechanical Engineering | AutoCAD, AVEVA E3D |
+| Sustainability | LCA, CO₂ analysis, ESG, Energy Efficiency |
 
-## Projects
+## 03 / SELECTED PROJECTS
 
-### 1. LEED Scorecard Analysis – Power BI
-Analysis of LEED-certified buildings to understand their sustainability performance, energy efficiency, and material-related credits. Created a Power BI dashboard to compare certification scores and identify improvement areas.
+### 01. LEED Scorecard Analysis
+`POWER BI` `BUILDING SUSTAINABILITY` `DATA ANALYSIS`
 
-[View Project](https://github.com/prasadsurya123/LEED-Scorecard-Analysis-PowerBI)
+An analysis of LEED v4-certified building projects, focusing on Energy and Atmosphere (EA) and Materials and Resources (MR) credits.
 
-### 2. Thermal Image Processing Using Python
-A Python-based project focused on processing thermal images and exploring image analysis techniques.
+The project compares four buildings across Germany and the United States to examine certification performance, credit distribution and opportunities for improvement.
 
-[View Project](https://github.com/prasadsurya123/THERMAL-IMAGE-PROCESSING-Using-PYTHON)
+**What I worked on**
+- Organising and analysing LEED scorecard data.
+- Comparing certification performance across projects.
+- Examining Energy and Materials credit categories.
+- Developing an interactive Power BI dashboard with country and project filters.
 
-### 3. Price Data Analysis
-A data analysis project focused on exploring price data and identifying patterns through data analysis.
+**Dashboard preview**
 
-[View Project](https://github.com/prasadsurya123/PRICE-DATA-ANALYSIS)
+![LEED Scorecard Analysis Dashboard](images/leed-dashboard.png)
 
+[Explore the project →](https://github.com/prasadsurya123/LEED-Scorecard-Analysis-PowerBI)
 
+---
 
-## Education
+### 02. Thermal Image Processing
+`PYTHON` `IMAGE PROCESSING`
 
-**M.Sc. Sustainable Building Systems**  
+A Python project exploring thermal image processing and image analysis techniques.
+
+[Explore the project →](https://github.com/prasadsurya123/THERMAL-IMAGE-PROCESSING-Using-PYTHON)
+
+---
+
+### 03. Price Data Analysis
+`DATA ANALYSIS` `PYTHON`
+
+A data analysis project involving price data, with a focus on exploring the dataset and identifying patterns.
+
+[Explore the project →](https://github.com/prasadsurya123/PRICE-DATA-ANALYSIS)
+
+---
+
+## 04 / EDUCATION
+
+**M.Sc. – Sustainable Building Systems**  
 Hochschule Ansbach, Germany  
 2023 – 2026
 
-**B.E. Mechanical Engineering**  
+**B.E. – Mechanical Engineering**  
 University of Mumbai, India  
 2019 – 2022
 
+---
 
+## 05 / CONNECT
 
-## Connect with me
+I am always interested in learning from other engineers, discussing technical projects and exploring opportunities in sustainable engineering.
 
-- LinkedIn: https://www.linkedin.com/in/prasadsuryawanshi/
-- Portfolio: https://sites.google.com/view/prasad-suryawanshi/
-- Email: prasadsury03@gmail.com
+- **LinkedIn:** [Prasad Suryawanshi](https://www.linkedin.com/in/prasadsuryawanshi/)
+- **Portfolio:** [My Portfolio](https://sites.google.com/view/prasad-suryawanshi/)
+- **Email:** [prasadsury03@gmail.com](mailto:prasadsury03@gmail.com)
+
+---
+
+*This profile is a record of my engineering work, experiments and continuous learning.*
