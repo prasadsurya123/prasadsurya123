@@ -1,4 +1,4 @@
-# PRASAD SURYAWANSHi
+# PRASAD SURYAWANSHI
 ### Mechanical Engineering | Sustainability Analytics | Building Performance | Data Analytics
 
 **Engineering systems through design, analysis and environmental performance.**
