@@ -1,22 +1,24 @@
 # Prasad Suryawanshi
 
-### Mechanical Engineering | Sustainable Building Systems | Energy & Data Analysis
+### Mechanical Engineering | Sustainable Building Systems | Energy & Environmental Analysis
 
-I am a Mechanical Engineer pursuing a Master's in Sustainable Building Systems at Hochschule Ansbach, Germany.
+Mechanical Engineer currently pursuing a Master's in Sustainable Building Systems at Hochschule Ansbach, Germany.
 
-My interests lie in understanding how engineering systems work, how buildings consume energy, and how technical decisions influence environmental performance.
+My interest is in understanding how engineering systems work, how buildings consume energy, and how design decisions influence environmental performance.
 
-I use this space to document projects, explore engineering tools, analyse data and share things I learn along the way.
+I enjoy exploring the connection between building technology, energy efficiency, renewable energy and sustainability. This GitHub profile is a place where I document my technical projects, engineering concepts and practical learning.
 
 ---
 
 ## 01 / CURRENT FOCUS
 
-- Sustainable building design and building performance
+- Sustainable building design and building energy performance
 - Energy efficiency and renewable energy systems
 - Life Cycle Assessment (LCA) and environmental impact
 - BIM-based building design and HVAC systems
-- Sustainability data analysis and visualisation
+- Sustainability analysis and data visualisation
+
+---
 
 ## 02 / TECHNICAL TOOLKIT
 
@@ -24,52 +26,126 @@ I use this space to document projects, explore engineering tools, analyse data a
 |---|---|
 | BIM & Building Design | Autodesk Revit, Dynamo |
 | Energy Simulation | Hottgenroth ETU-Planer, PV*SOL, Polysun |
-| Data Analysis | Python, Power BI, Excel |
+| Data Analysis | Python, Power BI, Microsoft Excel |
 | Mechanical Engineering | AutoCAD, AVEVA E3D |
-| Sustainability | LCA, CO₂ analysis, ESG, Energy Efficiency |
-
-## 03 / SELECTED PROJECTS
-
-### 01. LEED Scorecard Analysis
-`POWER BI` `BUILDING SUSTAINABILITY` `DATA ANALYSIS`
-
-An analysis of LEED v4-certified building projects, focusing on Energy and Atmosphere (EA) and Materials and Resources (MR) credits.
-
-The project compares four buildings across Germany and the United States to examine certification performance, credit distribution and opportunities for improvement.
-
-**What I worked on**
-- Organising and analysing LEED scorecard data.
-- Comparing certification performance across projects.
-- Examining Energy and Materials credit categories.
-- Developing an interactive Power BI dashboard with country and project filters.
-
-**Dashboard preview**
-
-![LEED Scorecard Analysis Dashboard](images/leed-dashboard.png)
-
-[Explore the project →](https://github.com/prasadsurya123/LEED-Scorecard-Analysis-PowerBI)
+| Sustainability | LCA, CO₂ Analysis, ESG, Energy Efficiency |
 
 ---
 
-### 02. Thermal Image Processing
+## 03 / ENGINEERING CONCEPTS
+
+I believe that understanding the principles behind engineering calculations is just as important as knowing how to use the software.
+
+These are some of the technical areas I study and explore.
+
+### 3.1 Building Physics & Energy Performance
+
+- Heat transfer: conduction, convection and radiation
+- Thermal insulation and thermal transmittance (U-value)
+- Heating and cooling energy demand
+- Thermal bridges and building envelope performance
+- Thermal comfort and indoor environmental conditions
+
+### 3.2 HVAC & Building Technology
+
+- Heating, ventilation and air conditioning systems
+- Heat pump operating principles
+- Coefficient of Performance (COP)
+- Air Handling Units (AHU)
+- Ventilation rates and indoor air quality
+- Heating and cooling load fundamentals
+
+### 3.3 Life Cycle Assessment (LCA)
+
+- Goal and scope definition
+- Life Cycle Inventory (LCI)
+- Life Cycle Impact Assessment (LCIA)
+- Interpretation of environmental impacts
+- Embodied carbon and operational carbon
+- ISO 14040 and ISO 14044
+
+### 3.4 Renewable Energy Systems
+
+- Photovoltaic system fundamentals
+- Solar irradiation and energy yield
+- PV module and system efficiency
+- Grid-connected photovoltaic systems
+- Energy generation and consumption analysis
+
+### 3.5 BIM & Digital Building Design
+
+- Building Information Modelling (BIM)
+- Parametric modelling using Dynamo
+- HVAC and MEP coordination
+- Building information and documentation
+- Digital building design workflows
+
+---
+
+## 04 / SELECTED PROJECTS
+
+### 01. LEED Scorecard Analysis – Power BI
+
+`POWER BI` `SUSTAINABLE BUILDINGS` `DATA ANALYSIS`
+
+An analysis of LEED v4-certified building projects to understand their sustainability performance, with particular attention to Energy and Atmosphere (EA) and Materials and Resources (MR) credits.
+
+The study compares four buildings across Germany and the United States.
+
+**Project work:**
+- Organising and analysing LEED scorecard data.
+- Comparing certification performance across buildings.
+- Examining Energy and Materials credit categories.
+- Developing an interactive Power BI dashboard.
+- Exploring opportunities for improving building sustainability performance.
+
+**Dashboard Preview**
+
+![LEED Scorecard Dashboard](images/leed-dashboard.png)
+
+[View Project Repository](https://github.com/prasadsurya123/LEED-Scorecard-Analysis-PowerBI)
+
+---
+
+### 02. Thermal Image Processing Using Python
+
 `PYTHON` `IMAGE PROCESSING`
 
-A Python project exploring thermal image processing and image analysis techniques.
+A Python-based project focused on processing thermal images and exploring image analysis techniques.
 
-[Explore the project →](https://github.com/prasadsurya123/THERMAL-IMAGE-PROCESSING-Using-PYTHON)
+[View Project Repository](https://github.com/prasadsurya123/THERMAL-IMAGE-PROCESSING-Using-PYTHON)
 
 ---
 
 ### 03. Price Data Analysis
-`DATA ANALYSIS` `PYTHON`
 
-A data analysis project involving price data, with a focus on exploring the dataset and identifying patterns.
+`DATA ANALYSIS`
 
-[Explore the project →](https://github.com/prasadsurya123/PRICE-DATA-ANALYSIS)
+A data analysis project focused on exploring price data, understanding patterns and working with datasets.
+
+[View Project Repository](https://github.com/prasadsurya123/PRICE-DATA-ANALYSIS)
 
 ---
 
-## 04 / EDUCATION
+## 05 / TECHNICAL LEARNING
+
+I am also interested in documenting engineering concepts beyond individual projects.
+
+Some topics I plan to explore and document include:
+
+- U-value calculations and building envelope performance
+- Heat pump performance and COP calculations
+- Building energy demand and energy efficiency
+- Life Cycle Assessment methodology and carbon accounting
+- Photovoltaic system performance
+- HVAC system fundamentals and thermal comfort
+- BIM-based building design workflows
+
+My aim is to connect theoretical knowledge with practical engineering applications through calculations, examples, technical diagrams and project work.
+
+---
+
+## 06 / EDUCATION
 
 **M.Sc. – Sustainable Building Systems**  
 Hochschule Ansbach, Germany  
@@ -81,9 +157,9 @@ University of Mumbai, India
 
 ---
 
-## 05 / CONNECT
+## 07 / CONNECT
 
-I am always interested in learning from other engineers, discussing technical projects and exploring opportunities in sustainable engineering.
+I am interested in connecting with engineers, researchers and professionals working in sustainable buildings, energy systems, environmental assessment and engineering.
 
 - **LinkedIn:** [Prasad Suryawanshi](https://www.linkedin.com/in/prasadsuryawanshi/)
 - **Portfolio:** [My Portfolio](https://sites.google.com/view/prasad-suryawanshi/)
@@ -91,4 +167,4 @@ I am always interested in learning from other engineers, discussing technical pr
 
 ---
 
-*This profile is a record of my engineering work, experiments and continuous learning.*
+*Learning, analysing and understanding engineering systems — one project at a time.*
