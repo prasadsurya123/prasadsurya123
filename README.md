@@ -208,9 +208,10 @@ October 2023 – Expected 2026
 University of Mumbai, India  
 June 2019 – May 2022
 
-**Diploma — Mechanical Engineering**  
-Larsen & Toubro institute of technology, India  
+**Diploma — Mechanical Engineering** 
+Larsen & toubro institute of technology, India
 June 2015 – May 2019
+
 ---
 
 ## 08 / CONNECT
